@@ -11,6 +11,10 @@
 > npx skills add adithya-s-k/manim_skill
 > ```
 
+[![Try Manim Animation Skills on Socialistic](https://socialistic.ai/api/embed/manim-skill-13362b?lang=en)](https://socialistic.ai/en/skill/manim-skill-13362b?utm_source=github&utm_medium=readme&utm_campaign=20261217-multilingual-education-creators&utm_content=badge)
+
+Or [generate a 3Blue1Brown-style Manim explainer in your browser](https://socialistic.ai/en/skill/manim-skill-13362b?utm_source=github&utm_medium=readme&utm_campaign=20261217-multilingual-education-creators&utm_content=hyperlink) (`manim-composer` + `manimce-best-practices` / `manimgl-best-practices`) with zero local Python, FFmpeg, or LaTeX setup.
+
 A comprehensive collection of best practices, patterns, and examples for both **Manim Community Edition** and **ManimGL** (3Blue1Brown's version). This repository provides battle-tested code examples and guidelines for creating mathematical animations.
 
 
